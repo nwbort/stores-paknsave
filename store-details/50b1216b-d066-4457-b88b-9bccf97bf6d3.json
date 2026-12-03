@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Whakatane",
   "banner": "PNS",
   "address": "45 King Street, Whakatane, 3120",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.961198,
   "longitude": 176.98257,
   "openingHours": [

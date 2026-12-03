@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Cameron Road",
   "banner": "PNS",
   "address": "476 Cameron Road, Tauranga, 3110",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.696716,
   "longitude": 176.161533,
   "openingHours": [

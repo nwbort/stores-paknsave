@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Richmond",
   "banner": "PNS",
   "address": "Croucher and Talbot Streeet, Richmond, Nelson, 7020",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.3386,
   "longitude": 173.1866,
   "openingHours": [

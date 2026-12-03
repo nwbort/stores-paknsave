@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Taupo",
   "banner": "PNS",
   "address": "105-131 Ruapehu Street, Taupo, 3330",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -38.685532,
   "longitude": 176.073247,
   "openingHours": [

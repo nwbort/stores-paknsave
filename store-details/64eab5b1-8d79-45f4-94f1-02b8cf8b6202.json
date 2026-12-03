@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Silverdale",
   "banner": "PNS",
   "address": "20 Hibiscus Coast Highway, Silverdale, Auckland, 0932",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.620413,
   "longitude": 174.672975,
   "openingHours": [

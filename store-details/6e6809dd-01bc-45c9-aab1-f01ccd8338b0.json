@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Thames",
   "banner": "PNS",
   "address": "100 Mary Street, Thames, 3500",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.138597,
   "longitude": 175.538994,
   "openingHours": [

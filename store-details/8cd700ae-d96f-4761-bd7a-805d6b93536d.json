@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Papanui",
   "banner": "PNS",
   "address": "171 Main North Road, Redwood, Christchurch, 8051",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.48557,
   "longitude": 172.61472,
   "openingHours": [

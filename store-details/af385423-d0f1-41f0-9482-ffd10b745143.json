@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Porirua",
   "banner": "PNS",
   "address": "12 Parumoana Street, Porirua City Centre, Porirua, 5022",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -41.131559,
   "longitude": 174.841818,
   "openingHours": [

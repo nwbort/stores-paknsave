@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE New Plymouth",
   "banner": "PNS",
   "address": "53 Leach Street, New Plymouth, 4310",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -39.05712,
   "longitude": 174.08127,
   "openingHours": [

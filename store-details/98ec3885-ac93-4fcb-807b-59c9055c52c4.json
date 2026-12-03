@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Petone",
   "banner": "PNS",
   "address": "114-124 Jackson Street, Petone, Wellington, 5012",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -41.224456,
   "longitude": 174.872537,
   "openingHours": [

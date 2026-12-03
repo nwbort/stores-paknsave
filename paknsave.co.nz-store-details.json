@@ -4,8 +4,8 @@
     "name": "PAKnSAVE Wairau Road",
     "banner": "PNS",
     "address": "30 Wairau Road, Wairau Valley, Auckland, 0627",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.778705,
     "longitude": 174.744295,
     "openingHours": [
@@ -86,8 +86,8 @@
     "name": "PAK'nSAVE Whanganui",
     "banner": "PNS",
     "address": "167 Glasgow Street, Whanganui, 4500",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -39.92638,
     "longitude": 175.038901,
     "openingHours": [
@@ -167,8 +167,8 @@
     "name": "PAK'nSAVE Mill Street",
     "banner": "PNS",
     "address": "17 Mill Street, Whitiora, Hamilton, 3200",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.7799,
     "longitude": 175.27281,
     "openingHours": [
@@ -249,8 +249,8 @@
     "name": "PAK'nSAVE Hawera",
     "banner": "PNS",
     "address": "54 Princes Street, Hawera, 4610",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -39.590947,
     "longitude": 174.283801,
     "openingHours": [
@@ -330,8 +330,8 @@
     "name": "PAK'nSAVE Tauriko",
     "banner": "PNS",
     "address": "2 Taurikura Drive, Tauriko, Tauranga, 3110",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.738653,
     "longitude": 176.103745,
     "openingHours": [
@@ -412,8 +412,8 @@
     "name": "PAK'nSAVE Kilbirnie",
     "banner": "PNS",
     "address": "76 Rongotai Road, Kilbirnie, Wellington, 6003",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -41.319324,
     "longitude": 174.79672,
     "openingHours": [
@@ -494,8 +494,8 @@
     "name": "PAK'nSAVE Highland Park",
     "banner": "PNS",
     "address": "503 - 505 Pakuranga Road, Highland Park, 2010",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.8988953,
     "longitude": 174.9047405,
     "openingHours": [
@@ -575,8 +575,8 @@
     "name": "PAK'nSAVE Queenstown",
     "banner": "PNS",
     "address": "302 Hawthorne Drive, Frankton, Queenstown, 9300",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -45.0108,
     "longitude": 168.7492,
     "openingHours": [
@@ -657,8 +657,8 @@
     "name": "PAK'nSAVE Westgate",
     "banner": "PNS",
     "address": "17-19 Fred Taylor Drive, Massey, Auckland, 0814",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.820257,
     "longitude": 174.608696,
     "openingHours": [
@@ -739,8 +739,8 @@
     "name": "PAK'nSAVE Glen Innes",
     "banner": "PNS",
     "address": "182 Apirana Avenue, Glen Innes, Auckland, 1072",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.875918,
     "longitude": 174.855148,
     "openingHours": [
@@ -821,8 +821,8 @@
     "name": "PAK'nSAVE Te Awamutu",
     "banner": "PNS",
     "address": "670 Cambridge Road, Te Awamutu, 3800",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -38.008101,
     "longitude": 175.340102,
     "openingHours": [
@@ -902,8 +902,8 @@
     "name": "PAK'nSAVE Papamoa",
     "banner": "PNS",
     "address": "42 Domain Road, Papamoa Beach, Papamoa, 3118",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.70191,
     "longitude": 176.283687,
     "openingHours": [
@@ -984,8 +984,8 @@
     "name": "PAK'nSAVE Kaitaia",
     "banner": "PNS",
     "address": "111 North Road, Kaitaia, 0410",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -35.09945,
     "longitude": 173.258322,
     "openingHours": [
@@ -1065,8 +1065,8 @@
     "name": "PAK'nSAVE Clendon",
     "banner": "PNS",
     "address": "16 Robert Ross Place, Clendon Park, Auckland, 2103",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.03242,
     "longitude": 174.867278,
     "openingHours": [
@@ -1147,8 +1147,8 @@
     "name": "PAK'nSAVE Palmerston North",
     "banner": "PNS",
     "address": "327 Ferguson Street, Palmerston North, 4410",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -40.359198,
     "longitude": 175.611537,
     "openingHours": [
@@ -1228,8 +1228,8 @@
     "name": "PAK'nSAVE Napier City",
     "banner": "PNS",
     "address": "25 Munroe Street, Napier South, Napier South NAPIER, 4110",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -39.494788,
     "longitude": 176.913562,
     "openingHours": [
@@ -1310,8 +1310,8 @@
     "name": "PAK'nSAVE Riccarton",
     "banner": "PNS",
     "address": "129 Riccarton Road, Riccarton, Christchurch, 8041",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -43.5312,
     "longitude": 172.5963,
     "openingHours": [
@@ -1392,8 +1392,8 @@
     "name": "PAK'nSAVE Upper Hutt",
     "banner": "PNS",
     "address": "Gibbons Street, Upper Hutt, 5018",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -41.123787,
     "longitude": 175.066601,
     "openingHours": [
@@ -1473,8 +1473,8 @@
     "name": "PAK'nSAVE Whakatane",
     "banner": "PNS",
     "address": "45 King Street, Whakatane, 3120",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.961198,
     "longitude": 176.98257,
     "openingHours": [
@@ -1554,8 +1554,8 @@
     "name": "PAK'nSAVE Whangarei",
     "banner": "PNS",
     "address": "104 Walton Street, Whangarei, 0110",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -35.725958,
     "longitude": 174.32475,
     "openingHours": [
@@ -1635,8 +1635,8 @@
     "name": "PAK'nSAVE New Plymouth",
     "banner": "PNS",
     "address": "53 Leach Street, New Plymouth, 4310",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -39.05712,
     "longitude": 174.08127,
     "openingHours": [
@@ -1716,8 +1716,8 @@
     "name": "PAK'nSAVE Richmond",
     "banner": "PNS",
     "address": "Croucher and Talbot Streeet, Richmond, Nelson, 7020",
-    "clickAndCollect": true,
     "delivery": true,
+    "clickAndCollect": true,
     "latitude": -41.3386,
     "longitude": 173.1866,
     "openingHours": [
@@ -1797,8 +1797,8 @@
     "name": "PAK'nSAVE Ormiston",
     "banner": "PNS",
     "address": "1 Bellingham Road, Flat Bush, Auckland, 2019",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.965078,
     "longitude": 174.914819,
     "openingHours": [
@@ -1879,8 +1879,8 @@
     "name": "PAK'nSAVE Botany",
     "banner": "PNS",
     "address": "501 Ti Rakau Drive, Northpark, Auckland, 2013",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.930652,
     "longitude": 174.913004,
     "openingHours": [
@@ -1961,8 +1961,8 @@
     "name": "PAK'nSAVE Moorhouse",
     "banner": "PNS",
     "address": "297 Moorhouse Avenue, Sydenham, Christchurch, 8011",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -43.5392,
     "longitude": 172.6383,
     "openingHours": [
@@ -2044,8 +2044,8 @@
     "name": "PAK'nSAVE Silverdale",
     "banner": "PNS",
     "address": "20 Hibiscus Coast Highway, Silverdale, Auckland, 0932",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.620413,
     "longitude": 174.672975,
     "openingHours": [
@@ -2126,8 +2126,8 @@
     "name": "PAK'nSAVE Albany",
     "banner": "PNS",
     "address": "Don McKinnon Drive, Albany, Auckland, 0632",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.729975,
     "longitude": 174.706725,
     "openingHours": [
@@ -2208,8 +2208,8 @@
     "name": "PAK'nSAVE Alderman Dr Henderson",
     "banner": "PNS",
     "address": "8-18 Alderman Drive, Henderson, Auckland, 0612",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.87743,
     "longitude": 174.63292,
     "openingHours": [
@@ -2290,8 +2290,8 @@
     "name": "PAK'nSAVE Tamatea",
     "banner": "PNS",
     "address": "Leicester Avenue, Tamatea, Napier, 4112",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -39.509905,
     "longitude": 176.869414,
     "openingHours": [
@@ -2372,8 +2372,8 @@
     "name": "PAK'nSAVE Thames",
     "banner": "PNS",
     "address": "100 Mary Street, Thames, 3500",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.138597,
     "longitude": 175.538994,
     "openingHours": [
@@ -2453,8 +2453,8 @@
     "name": "PAK'nSAVE Cameron Road",
     "banner": "PNS",
     "address": "476 Cameron Road, Tauranga, 3110",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.696716,
     "longitude": 176.161533,
     "openingHours": [
@@ -2534,8 +2534,8 @@
     "name": "PAK'nSAVE Rangiora",
     "banner": "PNS",
     "address": "2 Southbrook Road, Waimakariri, Rangiora, 7400",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -43.3248,
     "longitude": 172.5999,
     "openingHours": [
@@ -2617,8 +2617,8 @@
     "name": "PAK'nSAVE Rotorua",
     "banner": "PNS",
     "address": "Cnr Fenton and Amohau Streets, Rotorua, 3010",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -38.140495,
     "longitude": 176.25459,
     "openingHours": [
@@ -2698,8 +2698,8 @@
     "name": "PAK'nSAVE Papanui",
     "banner": "PNS",
     "address": "171 Main North Road, Redwood, Christchurch, 8051",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -43.48557,
     "longitude": 172.61472,
     "openingHours": [
@@ -2780,8 +2780,8 @@
     "name": "PAK'nSAVE Warkworth",
     "banner": "PNS",
     "address": "12 Hudson Road, Warkworth, 0910",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.392108,
     "longitude": 174.649519,
     "openingHours": [
@@ -2861,8 +2861,8 @@
     "name": "PAK'nSAVE Dunedin",
     "banner": "PNS",
     "address": "86 Hillside Road, South Dunedin, Dunedin, 9012",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -45.8927,
     "longitude": 170.4992,
     "openingHours": [
@@ -2943,8 +2943,8 @@
     "name": "PAK'nSAVE Lincoln Road",
     "banner": "PNS",
     "address": "202 Lincoln Road, Henderson, Auckland, 0610",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.857794,
     "longitude": 174.627968,
     "openingHours": [
@@ -3025,8 +3025,8 @@
     "name": "PAK'nSAVE Mangere",
     "banner": "PNS",
     "address": "44 Orly Avenue, Mangere, Auckland, 2022",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.968516,
     "longitude": 174.796863,
     "openingHours": [
@@ -3107,8 +3107,8 @@
     "name": "PAK'nSAVE Petone",
     "banner": "PNS",
     "address": "114-124 Jackson Street, Petone, Wellington, 5012",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -41.224456,
     "longitude": 174.872537,
     "openingHours": [
@@ -3189,8 +3189,8 @@
     "name": "PAK'nSAVE Manukau",
     "banner": "PNS",
     "address": "6 Cavendish Drive, Manukau City, Auckland, 2104",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.987929,
     "longitude": 174.880604,
     "openingHours": [
@@ -3271,8 +3271,8 @@
     "name": "PAK'nSAVE Papakura",
     "banner": "PNS",
     "address": "331-345 Great South Road, Takanini, Auckland, 2110",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.053393,
     "longitude": 174.93096,
     "openingHours": [
@@ -3353,8 +3353,8 @@
     "name": "PAK'nSAVE Porirua",
     "banner": "PNS",
     "address": "12 Parumoana Street, Porirua City Centre, Porirua, 5022",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -41.131559,
     "longitude": 174.841818,
     "openingHours": [
@@ -3435,8 +3435,8 @@
     "name": "PAK'nSAVE Timaru",
     "banner": "PNS",
     "address": "Evans Street, Waimataitai, Timaru, 7910",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -44.383,
     "longitude": 171.2366,
     "openingHours": [
@@ -3516,8 +3516,8 @@
     "name": "PAK'nSAVE Mt Albert",
     "banner": "PNS",
     "address": "1167-1177 New North Road, Auckland, 1025",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.89305,
     "longitude": 174.70624,
     "openingHours": [
@@ -3597,8 +3597,8 @@
     "name": "PAK'nSAVE Hastings",
     "banner": "PNS",
     "address": "602 Heretaunga Street West, West End Shopping Centre, Hastings, 4120",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -39.636804,
     "longitude": 176.836635,
     "openingHours": [
@@ -3679,8 +3679,8 @@
     "name": "PAK'nSAVE Lower Hutt",
     "banner": "PNS",
     "address": "20 Brunswick Street, Hutt Central, Lower Hutt, 5010",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -41.205578,
     "longitude": 174.913149,
     "openingHours": [
@@ -3761,8 +3761,8 @@
     "name": "PAK'nSAVE Taupo",
     "banner": "PNS",
     "address": "105-131 Ruapehu Street, Taupo, 3330",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -38.685532,
     "longitude": 176.073247,
     "openingHours": [
@@ -3842,8 +3842,8 @@
     "name": "PAK'nSAVE Rolleston",
     "banner": "PNS",
     "address": "157 Levi Road, Rolleston, Rolleston, 7614",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -43.59731231,
     "longitude": 172.39645748,
     "openingHours": [
@@ -3924,8 +3924,8 @@
     "name": "PAK'nSAVE Hornby",
     "banner": "PNS",
     "address": "418 Main South Road, Hornby, Christchurch, 8042",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -43.543,
     "longitude": 172.5232,
     "openingHours": [
@@ -4006,8 +4006,8 @@
     "name": "PAK'nSAVE Sylvia Park",
     "banner": "PNS",
     "address": "286 Mt Wellington Highway, Mt Wellington, Auckland, 1060",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.913347,
     "longitude": 174.84009,
     "openingHours": [
@@ -4088,8 +4088,8 @@
     "name": "PAK'nSAVE Kapiti",
     "banner": "PNS",
     "address": "76 Rimu Road, Paraparaumu, 5032",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -40.9180863,
     "longitude": 175.0017611,
     "openingHours": [
@@ -4169,8 +4169,8 @@
     "name": "PAK'nSAVE Pukekohe",
     "banner": "PNS",
     "address": "99 Queen Street, Pukekohe, 2120",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.205157,
     "longitude": 174.899612,
     "openingHours": [
@@ -4250,8 +4250,8 @@
     "name": "PAK'nSAVE Blenheim",
     "banner": "PNS",
     "address": "1 Westwood Avenue, Springlands, Blenheim, 7271",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -41.5087,
     "longitude": 173.9234,
     "openingHours": [
@@ -4332,8 +4332,8 @@
     "name": "PAK'nSAVE Masterton",
     "banner": "PNS",
     "address": "424 Queen Street, Kuripuni, Masterton, 5810",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -40.957214,
     "longitude": 175.649687,
     "openingHours": [
@@ -4414,8 +4414,8 @@
     "name": "PAK'nSAVE Clarence Street",
     "banner": "PNS",
     "address": "85 Clarence Street, Hamilton Lake, Hamilton, 3204",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -37.795653,
     "longitude": 175.282839,
     "openingHours": [
@@ -4496,8 +4496,8 @@
     "name": "PAK'nSAVE Invercargill",
     "banner": "PNS",
     "address": "95 Tay Street, Invercargill, Invercargill, 9810",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -46.4143,
     "longitude": 168.353,
     "openingHours": [
@@ -4578,8 +4578,8 @@
     "name": "PAK'nSAVE Wainoni",
     "banner": "PNS",
     "address": "174 Wainoni Road, Avondale, Christchurch, 8061",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -43.5125,
     "longitude": 172.6933,
     "openingHours": [
@@ -4660,8 +4660,8 @@
     "name": "PAK'nSAVE Royal Oak",
     "banner": "PNS",
     "address": "691 Manukau Road, Royal Oak, Auckland, 1023",
-    "clickAndCollect": true,
     "delivery": false,
+    "clickAndCollect": true,
     "latitude": -36.91014,
     "longitude": 174.77342,
     "openingHours": [

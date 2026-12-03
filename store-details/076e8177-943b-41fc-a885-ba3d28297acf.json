@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Mill Street",
   "banner": "PNS",
   "address": "17 Mill Street, Whitiora, Hamilton, 3200",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.7799,
   "longitude": 175.27281,
   "openingHours": [

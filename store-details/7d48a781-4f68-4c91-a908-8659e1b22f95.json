@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Rotorua",
   "banner": "PNS",
   "address": "Cnr Fenton and Amohau Streets, Rotorua, 3010",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -38.140495,
   "longitude": 176.25459,
   "openingHours": [

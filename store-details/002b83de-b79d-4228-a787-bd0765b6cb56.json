@@ -3,8 +3,8 @@
   "name": "PAKnSAVE Wairau Road",
   "banner": "PNS",
   "address": "30 Wairau Road, Wairau Valley, Auckland, 0627",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.778705,
   "longitude": 174.744295,
   "openingHours": [

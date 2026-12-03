@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Royal Oak",
   "banner": "PNS",
   "address": "691 Manukau Road, Royal Oak, Auckland, 1023",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.91014,
   "longitude": 174.77342,
   "openingHours": [

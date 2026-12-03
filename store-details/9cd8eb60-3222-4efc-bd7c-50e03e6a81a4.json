@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Manukau",
   "banner": "PNS",
   "address": "6 Cavendish Drive, Manukau City, Auckland, 2104",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.987929,
   "longitude": 174.880604,
   "openingHours": [

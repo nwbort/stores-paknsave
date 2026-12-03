@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Rangiora",
   "banner": "PNS",
   "address": "2 Southbrook Road, Waimakariri, Rangiora, 7400",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.3248,
   "longitude": 172.5999,
   "openingHours": [

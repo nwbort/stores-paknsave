@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Botany",
   "banner": "PNS",
   "address": "501 Ti Rakau Drive, Northpark, Auckland, 2013",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.930652,
   "longitude": 174.913004,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Papakura",
   "banner": "PNS",
   "address": "331-345 Great South Road, Takanini, Auckland, 2110",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.053393,
   "longitude": 174.93096,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Timaru",
   "banner": "PNS",
   "address": "Evans Street, Waimataitai, Timaru, 7910",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -44.383,
   "longitude": 171.2366,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Westgate",
   "banner": "PNS",
   "address": "17-19 Fred Taylor Drive, Massey, Auckland, 0814",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.820257,
   "longitude": 174.608696,
   "openingHours": [

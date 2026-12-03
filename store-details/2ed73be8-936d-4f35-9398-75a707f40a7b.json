@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Queenstown",
   "banner": "PNS",
   "address": "302 Hawthorne Drive, Frankton, Queenstown, 9300",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -45.0108,
   "longitude": 168.7492,
   "openingHours": [

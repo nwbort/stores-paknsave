@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Papamoa",
   "banner": "PNS",
   "address": "42 Domain Road, Papamoa Beach, Papamoa, 3118",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.70191,
   "longitude": 176.283687,
   "openingHours": [

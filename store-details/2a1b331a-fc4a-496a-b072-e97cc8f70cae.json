@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Highland Park",
   "banner": "PNS",
   "address": "503 - 505 Pakuranga Road, Highland Park, 2010",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.8988953,
   "longitude": 174.9047405,
   "openingHours": [

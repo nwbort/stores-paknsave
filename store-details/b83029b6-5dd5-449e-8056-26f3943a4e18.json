@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Lower Hutt",
   "banner": "PNS",
   "address": "20 Brunswick Street, Hutt Central, Lower Hutt, 5010",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -41.205578,
   "longitude": 174.913149,
   "openingHours": [

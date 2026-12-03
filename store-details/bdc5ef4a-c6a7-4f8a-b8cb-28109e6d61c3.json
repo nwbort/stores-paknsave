@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Rolleston",
   "banner": "PNS",
   "address": "157 Levi Road, Rolleston, Rolleston, 7614",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.59731231,
   "longitude": 172.39645748,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Napier City",
   "banner": "PNS",
   "address": "25 Munroe Street, Napier South, Napier South NAPIER, 4110",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -39.494788,
   "longitude": 176.913562,
   "openingHours": [

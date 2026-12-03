@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Tauriko",
   "banner": "PNS",
   "address": "2 Taurikura Drive, Tauriko, Tauranga, 3110",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.738653,
   "longitude": 176.103745,
   "openingHours": [

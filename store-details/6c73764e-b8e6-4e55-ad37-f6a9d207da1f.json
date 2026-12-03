@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Alderman Dr Henderson",
   "banner": "PNS",
   "address": "8-18 Alderman Drive, Henderson, Auckland, 0612",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.87743,
   "longitude": 174.63292,
   "openingHours": [

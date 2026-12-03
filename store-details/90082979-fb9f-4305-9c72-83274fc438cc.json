@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Dunedin",
   "banner": "PNS",
   "address": "86 Hillside Road, South Dunedin, Dunedin, 9012",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -45.8927,
   "longitude": 170.4992,
   "openingHours": [

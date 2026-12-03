@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Upper Hutt",
   "banner": "PNS",
   "address": "Gibbons Street, Upper Hutt, 5018",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -41.123787,
   "longitude": 175.066601,
   "openingHours": [

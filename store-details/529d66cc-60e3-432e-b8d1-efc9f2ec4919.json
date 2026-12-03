@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Whangarei",
   "banner": "PNS",
   "address": "104 Walton Street, Whangarei, 0110",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -35.725958,
   "longitude": 174.32475,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Lincoln Road",
   "banner": "PNS",
   "address": "202 Lincoln Road, Henderson, Auckland, 0610",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.857794,
   "longitude": 174.627968,
   "openingHours": [

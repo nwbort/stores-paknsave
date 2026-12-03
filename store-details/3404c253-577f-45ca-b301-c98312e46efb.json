@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Glen Innes",
   "banner": "PNS",
   "address": "182 Apirana Avenue, Glen Innes, Auckland, 1072",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.875918,
   "longitude": 174.855148,
   "openingHours": [

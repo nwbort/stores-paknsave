@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Kilbirnie",
   "banner": "PNS",
   "address": "76 Rongotai Road, Kilbirnie, Wellington, 6003",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -41.319324,
   "longitude": 174.79672,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Kaitaia",
   "banner": "PNS",
   "address": "111 North Road, Kaitaia, 0410",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -35.09945,
   "longitude": 173.258322,
   "openingHours": [

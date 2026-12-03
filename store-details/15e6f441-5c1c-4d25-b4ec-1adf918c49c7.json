@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Hawera",
   "banner": "PNS",
   "address": "54 Princes Street, Hawera, 4610",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -39.590947,
   "longitude": 174.283801,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Whanganui",
   "banner": "PNS",
   "address": "167 Glasgow Street, Whanganui, 4500",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -39.92638,
   "longitude": 175.038901,
   "openingHours": [

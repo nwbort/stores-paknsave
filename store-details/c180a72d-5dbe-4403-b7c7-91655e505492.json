@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Kapiti",
   "banner": "PNS",
   "address": "76 Rimu Road, Paraparaumu, 5032",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -40.9180863,
   "longitude": 175.0017611,
   "openingHours": [

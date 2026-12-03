@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Sylvia Park",
   "banner": "PNS",
   "address": "286 Mt Wellington Highway, Mt Wellington, Auckland, 1060",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.913347,
   "longitude": 174.84009,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Warkworth",
   "banner": "PNS",
   "address": "12 Hudson Road, Warkworth, 0910",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.392108,
   "longitude": 174.649519,
   "openingHours": [

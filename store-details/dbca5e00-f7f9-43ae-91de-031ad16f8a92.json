@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Wainoni",
   "banner": "PNS",
   "address": "174 Wainoni Road, Avondale, Christchurch, 8061",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.5125,
   "longitude": 172.6933,
   "openingHours": [

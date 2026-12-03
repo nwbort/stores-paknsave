@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Mangere",
   "banner": "PNS",
   "address": "44 Orly Avenue, Mangere, Auckland, 2022",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.968516,
   "longitude": 174.796863,
   "openingHours": [

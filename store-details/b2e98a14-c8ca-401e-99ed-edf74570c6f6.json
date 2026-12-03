@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Mt Albert",
   "banner": "PNS",
   "address": "1167-1177 New North Road, Auckland, 1025",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -36.89305,
   "longitude": 174.70624,
   "openingHours": [

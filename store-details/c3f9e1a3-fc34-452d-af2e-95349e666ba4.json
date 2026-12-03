@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Blenheim",
   "banner": "PNS",
   "address": "1 Westwood Avenue, Springlands, Blenheim, 7271",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -41.5087,
   "longitude": 173.9234,
   "openingHours": [

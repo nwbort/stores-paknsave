@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Tamatea",
   "banner": "PNS",
   "address": "Leicester Avenue, Tamatea, Napier, 4112",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -39.509905,
   "longitude": 176.869414,
   "openingHours": [

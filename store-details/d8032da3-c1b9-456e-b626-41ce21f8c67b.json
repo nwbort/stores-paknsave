@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Invercargill",
   "banner": "PNS",
   "address": "95 Tay Street, Invercargill, Invercargill, 9810",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -46.4143,
   "longitude": 168.353,
   "openingHours": [

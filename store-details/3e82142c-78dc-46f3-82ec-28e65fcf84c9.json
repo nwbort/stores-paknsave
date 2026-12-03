@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Clendon",
   "banner": "PNS",
   "address": "16 Robert Ross Place, Clendon Park, Auckland, 2103",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.03242,
   "longitude": 174.867278,
   "openingHours": [

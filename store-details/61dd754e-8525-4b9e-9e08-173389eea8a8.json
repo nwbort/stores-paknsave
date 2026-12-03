@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Moorhouse",
   "banner": "PNS",
   "address": "297 Moorhouse Avenue, Sydenham, Christchurch, 8011",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.5392,
   "longitude": 172.6383,
   "openingHours": [

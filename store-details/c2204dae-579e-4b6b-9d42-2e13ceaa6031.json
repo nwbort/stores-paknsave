@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Pukekohe",
   "banner": "PNS",
   "address": "99 Queen Street, Pukekohe, 2120",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.205157,
   "longitude": 174.899612,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Clarence Street",
   "banner": "PNS",
   "address": "85 Clarence Street, Hamilton Lake, Hamilton, 3204",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -37.795653,
   "longitude": 175.282839,
   "openingHours": [

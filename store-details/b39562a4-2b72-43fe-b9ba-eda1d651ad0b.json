@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Hastings",
   "banner": "PNS",
   "address": "602 Heretaunga Street West, West End Shopping Centre, Hastings, 4120",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -39.636804,
   "longitude": 176.836635,
   "openingHours": [

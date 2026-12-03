@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Masterton",
   "banner": "PNS",
   "address": "424 Queen Street, Kuripuni, Masterton, 5810",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -40.957214,
   "longitude": 175.649687,
   "openingHours": [

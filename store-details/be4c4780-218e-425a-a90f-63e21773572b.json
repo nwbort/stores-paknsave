@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Hornby",
   "banner": "PNS",
   "address": "418 Main South Road, Hornby, Christchurch, 8042",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.543,
   "longitude": 172.5232,
   "openingHours": [

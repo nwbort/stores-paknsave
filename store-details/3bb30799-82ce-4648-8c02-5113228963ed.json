@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Te Awamutu",
   "banner": "PNS",
   "address": "670 Cambridge Road, Te Awamutu, 3800",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -38.008101,
   "longitude": 175.340102,
   "openingHours": [

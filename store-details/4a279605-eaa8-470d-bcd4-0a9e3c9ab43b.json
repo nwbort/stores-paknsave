@@ -3,8 +3,8 @@
   "name": "PAK'nSAVE Riccarton",
   "banner": "PNS",
   "address": "129 Riccarton Road, Riccarton, Christchurch, 8041",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.5312,
   "longitude": 172.5963,
   "openingHours": [
