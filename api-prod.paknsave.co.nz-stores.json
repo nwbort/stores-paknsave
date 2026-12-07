@@ -488,14 +488,14 @@
       "minimumOrderAmountInCents": 100
     },
     {
-      "id": "65defcf2-bc15-490e-a84f-1f13b769cd22",
-      "name": "PAK'nSAVE Albany",
+      "id": "d6d39eea-889d-4e20-923c-55cab225cf7f",
+      "name": "PAK'nSAVE Clarence Street",
       "banner": "PNS",
-      "address": "Don McKinnon Drive, Albany, Auckland, 0632",
+      "address": "85 Clarence Street, Hamilton Lake, Hamilton, 3204",
       "delivery": false,
       "clickAndCollect": true,
-      "latitude": -36.729975,
-      "longitude": 174.706725,
+      "latitude": -37.795653,
+      "longitude": 175.282839,
       "openingHours": [
         {
           "day": "MONDAY",
@@ -541,11 +541,11 @@
         }
       ],
       "phone": "0800 PAKNSAVE",
-      "localPhone": "09 415 1000",
+      "localPhone": "078394056",
       "linkDetails": {
-        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5071/liquor-license.pdf"
+        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5003/liquor-license.pdf"
       },
-      "physicalStoreCode": "0000106678",
+      "physicalStoreCode": "0000106669",
       "region": "NI",
       "salesOrgId": "5000",
       "onboardingMode": false,
@@ -556,93 +556,11 @@
       "physicalActive": true,
       "servicesAndFacilities": [],
       "physicalAddress": {
-        "streetName": "Don McKinnon Drive",
-        "cityName": "Auckland",
-        "additionalCityName": "Albany",
-        "regionName": "Auckland",
-        "postalCode": "0632",
-        "countryCode": "NZ",
-        "countryName": "New Zealand"
-      },
-      "deliverySubscriptionProperties": {
-        "available": false
-      },
-      "minimumOrderAmountInCents": 100
-    },
-    {
-      "id": "c0f80e87-16be-4488-9553-da437e8c6c2a",
-      "name": "PAK'nSAVE Sylvia Park",
-      "banner": "PNS",
-      "address": "286 Mt Wellington Highway, Mt Wellington, Auckland, 1060",
-      "delivery": false,
-      "clickAndCollect": true,
-      "latitude": -36.913347,
-      "longitude": 174.84009,
-      "openingHours": [
-        {
-          "day": "MONDAY",
-          "dayShort": "Mon",
-          "open": "8:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "TUESDAY",
-          "dayShort": "Tue",
-          "open": "8:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "WEDNESDAY",
-          "dayShort": "Wed",
-          "open": "8:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "THURSDAY",
-          "dayShort": "Thu",
-          "open": "8:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "FRIDAY",
-          "dayShort": "Fri",
-          "open": "8:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "SATURDAY",
-          "dayShort": "Sat",
-          "open": "8:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "SUNDAY",
-          "dayShort": "Sun",
-          "open": "8:00 AM",
-          "close": "10:00 PM"
-        }
-      ],
-      "phone": "0800 PAKNSAVE",
-      "localPhone": "09 526 1790",
-      "linkDetails": {
-        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5075/liquor-license.pdf"
-      },
-      "physicalStoreCode": "0000106704",
-      "region": "NI",
-      "salesOrgId": "5000",
-      "onboardingMode": false,
-      "defaultCollectType": "COUNTER",
-      "expressTimeslots": true,
-      "expressProductLimit": 0,
-      "onlineActive": true,
-      "physicalActive": true,
-      "servicesAndFacilities": [],
-      "physicalAddress": {
-        "streetName": "286 Mt Wellington Highway",
-        "cityName": "Auckland",
-        "additionalCityName": "Mt Wellington",
-        "regionName": "Auckland",
-        "postalCode": "1060",
+        "streetName": "85 Clarence Street",
+        "cityName": "Hamilton",
+        "additionalCityName": "Hamilton Lake",
+        "regionName": "Waikato",
+        "postalCode": "3204",
         "countryCode": "NZ",
         "countryName": "New Zealand"
       },
@@ -816,6 +734,88 @@
       "minimumOrderAmountInCents": 100
     },
     {
+      "id": "65defcf2-bc15-490e-a84f-1f13b769cd22",
+      "name": "PAK'nSAVE Albany",
+      "banner": "PNS",
+      "address": "Don McKinnon Drive, Albany, Auckland, 0632",
+      "delivery": false,
+      "clickAndCollect": true,
+      "latitude": -36.729975,
+      "longitude": 174.706725,
+      "openingHours": [
+        {
+          "day": "MONDAY",
+          "dayShort": "Mon",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "TUESDAY",
+          "dayShort": "Tue",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "WEDNESDAY",
+          "dayShort": "Wed",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "THURSDAY",
+          "dayShort": "Thu",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "FRIDAY",
+          "dayShort": "Fri",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "SATURDAY",
+          "dayShort": "Sat",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "SUNDAY",
+          "dayShort": "Sun",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        }
+      ],
+      "phone": "0800 PAKNSAVE",
+      "localPhone": "09 415 1000",
+      "linkDetails": {
+        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5071/liquor-license.pdf"
+      },
+      "physicalStoreCode": "0000106678",
+      "region": "NI",
+      "salesOrgId": "5000",
+      "onboardingMode": false,
+      "defaultCollectType": "CONCIERGE",
+      "expressTimeslots": true,
+      "expressProductLimit": 0,
+      "onlineActive": true,
+      "physicalActive": true,
+      "servicesAndFacilities": [],
+      "physicalAddress": {
+        "streetName": "Don McKinnon Drive",
+        "cityName": "Auckland",
+        "additionalCityName": "Albany",
+        "regionName": "Auckland",
+        "postalCode": "0632",
+        "countryCode": "NZ",
+        "countryName": "New Zealand"
+      },
+      "deliverySubscriptionProperties": {
+        "available": false
+      },
+      "minimumOrderAmountInCents": 100
+    },
+    {
       "id": "529d66cc-60e3-432e-b8d1-efc9f2ec4919",
       "name": "PAK'nSAVE Whangarei",
       "banner": "PNS",
@@ -888,6 +888,88 @@
         "cityName": "Whangarei",
         "regionName": "Northland",
         "postalCode": "0110",
+        "countryCode": "NZ",
+        "countryName": "New Zealand"
+      },
+      "deliverySubscriptionProperties": {
+        "available": false
+      },
+      "minimumOrderAmountInCents": 100
+    },
+    {
+      "id": "c0f80e87-16be-4488-9553-da437e8c6c2a",
+      "name": "PAK'nSAVE Sylvia Park",
+      "banner": "PNS",
+      "address": "286 Mt Wellington Highway, Mt Wellington, Auckland, 1060",
+      "delivery": false,
+      "clickAndCollect": true,
+      "latitude": -36.913347,
+      "longitude": 174.84009,
+      "openingHours": [
+        {
+          "day": "MONDAY",
+          "dayShort": "Mon",
+          "open": "8:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "TUESDAY",
+          "dayShort": "Tue",
+          "open": "8:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "WEDNESDAY",
+          "dayShort": "Wed",
+          "open": "8:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "THURSDAY",
+          "dayShort": "Thu",
+          "open": "8:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "FRIDAY",
+          "dayShort": "Fri",
+          "open": "8:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "SATURDAY",
+          "dayShort": "Sat",
+          "open": "8:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "SUNDAY",
+          "dayShort": "Sun",
+          "open": "8:00 AM",
+          "close": "10:00 PM"
+        }
+      ],
+      "phone": "0800 PAKNSAVE",
+      "localPhone": "09 526 1790",
+      "linkDetails": {
+        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5075/liquor-license.pdf"
+      },
+      "physicalStoreCode": "0000106704",
+      "region": "NI",
+      "salesOrgId": "5000",
+      "onboardingMode": false,
+      "defaultCollectType": "COUNTER",
+      "expressTimeslots": true,
+      "expressProductLimit": 0,
+      "onlineActive": true,
+      "physicalActive": true,
+      "servicesAndFacilities": [],
+      "physicalAddress": {
+        "streetName": "286 Mt Wellington Highway",
+        "cityName": "Auckland",
+        "additionalCityName": "Mt Wellington",
+        "regionName": "Auckland",
+        "postalCode": "1060",
         "countryCode": "NZ",
         "countryName": "New Zealand"
       },
@@ -1633,88 +1715,6 @@
       "minimumOrderAmountInCents": 100
     },
     {
-      "id": "d6d39eea-889d-4e20-923c-55cab225cf7f",
-      "name": "PAK'nSAVE Clarence Street",
-      "banner": "PNS",
-      "address": "85 Clarence Street, Hamilton Lake, Hamilton, 3204",
-      "delivery": false,
-      "clickAndCollect": true,
-      "latitude": -37.795653,
-      "longitude": 175.282839,
-      "openingHours": [
-        {
-          "day": "MONDAY",
-          "dayShort": "Mon",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "TUESDAY",
-          "dayShort": "Tue",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "WEDNESDAY",
-          "dayShort": "Wed",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "THURSDAY",
-          "dayShort": "Thu",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "FRIDAY",
-          "dayShort": "Fri",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "SATURDAY",
-          "dayShort": "Sat",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "SUNDAY",
-          "dayShort": "Sun",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        }
-      ],
-      "phone": "0800 PAKNSAVE",
-      "localPhone": "078394056",
-      "linkDetails": {
-        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5003/liquor-license.pdf"
-      },
-      "physicalStoreCode": "0000106669",
-      "region": "NI",
-      "salesOrgId": "5000",
-      "onboardingMode": false,
-      "defaultCollectType": "LOCKER",
-      "expressTimeslots": true,
-      "expressProductLimit": 0,
-      "onlineActive": true,
-      "physicalActive": true,
-      "servicesAndFacilities": [],
-      "physicalAddress": {
-        "streetName": "85 Clarence Street",
-        "cityName": "Hamilton",
-        "additionalCityName": "Hamilton Lake",
-        "regionName": "Waikato",
-        "postalCode": "3204",
-        "countryCode": "NZ",
-        "countryName": "New Zealand"
-      },
-      "deliverySubscriptionProperties": {
-        "available": false
-      },
-      "minimumOrderAmountInCents": 100
-    },
-    {
       "id": "60561e46-ece7-43a7-b142-9b14812586e4",
       "name": "PAK'nSAVE Botany",
       "banner": "PNS",
@@ -1788,6 +1788,87 @@
         "additionalCityName": "Northpark",
         "regionName": "Auckland",
         "postalCode": "2013",
+        "countryCode": "NZ",
+        "countryName": "New Zealand"
+      },
+      "deliverySubscriptionProperties": {
+        "available": false
+      },
+      "minimumOrderAmountInCents": 100
+    },
+    {
+      "id": "c2204dae-579e-4b6b-9d42-2e13ceaa6031",
+      "name": "PAK'nSAVE Pukekohe",
+      "banner": "PNS",
+      "address": "99 Queen Street, Pukekohe, 2120",
+      "delivery": false,
+      "clickAndCollect": true,
+      "latitude": -37.205157,
+      "longitude": 174.899612,
+      "openingHours": [
+        {
+          "day": "MONDAY",
+          "dayShort": "Mon",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "TUESDAY",
+          "dayShort": "Tue",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "WEDNESDAY",
+          "dayShort": "Wed",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "THURSDAY",
+          "dayShort": "Thu",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "FRIDAY",
+          "dayShort": "Fri",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "SATURDAY",
+          "dayShort": "Sat",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "SUNDAY",
+          "dayShort": "Sun",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        }
+      ],
+      "phone": "0800 PAKNSAVE",
+      "localPhone": "092380400",
+      "linkDetails": {
+        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5095/liquor-license.pdf"
+      },
+      "physicalStoreCode": "0000106686",
+      "region": "NI",
+      "salesOrgId": "5000",
+      "onboardingMode": false,
+      "defaultCollectType": "CONCIERGE",
+      "expressTimeslots": true,
+      "expressProductLimit": 0,
+      "onlineActive": true,
+      "physicalActive": true,
+      "servicesAndFacilities": [],
+      "physicalAddress": {
+        "streetName": "99 Queen Street",
+        "cityName": "Pukekohe",
+        "regionName": "Auckland",
+        "postalCode": "2120",
         "countryCode": "NZ",
         "countryName": "New Zealand"
       },
@@ -1950,87 +2031,6 @@
         "cityName": "Palmerston North",
         "regionName": "Manawatu-Wanganui",
         "postalCode": "4410",
-        "countryCode": "NZ",
-        "countryName": "New Zealand"
-      },
-      "deliverySubscriptionProperties": {
-        "available": false
-      },
-      "minimumOrderAmountInCents": 100
-    },
-    {
-      "id": "c2204dae-579e-4b6b-9d42-2e13ceaa6031",
-      "name": "PAK'nSAVE Pukekohe",
-      "banner": "PNS",
-      "address": "99 Queen Street, Pukekohe, 2120",
-      "delivery": false,
-      "clickAndCollect": true,
-      "latitude": -37.205157,
-      "longitude": 174.899612,
-      "openingHours": [
-        {
-          "day": "MONDAY",
-          "dayShort": "Mon",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "TUESDAY",
-          "dayShort": "Tue",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "WEDNESDAY",
-          "dayShort": "Wed",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "THURSDAY",
-          "dayShort": "Thu",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "FRIDAY",
-          "dayShort": "Fri",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "SATURDAY",
-          "dayShort": "Sat",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "SUNDAY",
-          "dayShort": "Sun",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        }
-      ],
-      "phone": "0800 PAKNSAVE",
-      "localPhone": "092380400",
-      "linkDetails": {
-        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000010/5095/liquor-license.pdf"
-      },
-      "physicalStoreCode": "0000106686",
-      "region": "NI",
-      "salesOrgId": "5000",
-      "onboardingMode": false,
-      "defaultCollectType": "CONCIERGE",
-      "expressTimeslots": true,
-      "expressProductLimit": 0,
-      "onlineActive": true,
-      "physicalActive": true,
-      "servicesAndFacilities": [],
-      "physicalAddress": {
-        "streetName": "99 Queen Street",
-        "cityName": "Pukekohe",
-        "regionName": "Auckland",
-        "postalCode": "2120",
         "countryCode": "NZ",
         "countryName": "New Zealand"
       },
@@ -2276,88 +2276,6 @@
         "cityName": "Hawera",
         "regionName": "Taranaki",
         "postalCode": "4610",
-        "countryCode": "NZ",
-        "countryName": "New Zealand"
-      },
-      "deliverySubscriptionProperties": {
-        "available": false
-      },
-      "minimumOrderAmountInCents": 100
-    },
-    {
-      "id": "d8032da3-c1b9-456e-b626-41ce21f8c67b",
-      "name": "PAK'nSAVE Invercargill",
-      "banner": "PNS",
-      "address": "95 Tay Street, Invercargill, Invercargill, 9810",
-      "delivery": false,
-      "clickAndCollect": true,
-      "latitude": -46.4143,
-      "longitude": 168.353,
-      "openingHours": [
-        {
-          "day": "MONDAY",
-          "dayShort": "Mon",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "TUESDAY",
-          "dayShort": "Tue",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "WEDNESDAY",
-          "dayShort": "Wed",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "THURSDAY",
-          "dayShort": "Thu",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "FRIDAY",
-          "dayShort": "Fri",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "SATURDAY",
-          "dayShort": "Sat",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        },
-        {
-          "day": "SUNDAY",
-          "dayShort": "Sun",
-          "open": "8:00 AM",
-          "close": "9:00 PM"
-        }
-      ],
-      "phone": "0800 PAKNSAVE",
-      "localPhone": "032144864",
-      "linkDetails": {
-        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000000/9018/liquor-license.pdf"
-      },
-      "physicalStoreCode": "0000009018",
-      "region": "SI",
-      "salesOrgId": "12",
-      "onboardingMode": false,
-      "defaultCollectType": "CONCIERGE",
-      "expressTimeslots": false,
-      "onlineActive": true,
-      "physicalActive": true,
-      "servicesAndFacilities": [],
-      "physicalAddress": {
-        "houseID": "95",
-        "streetName": "Tay Street",
-        "cityName": "Invercargill",
-        "regionName": "Southland",
-        "districtName": "Invercargill",
-        "postalCode": "9810",
         "countryCode": "NZ",
         "countryName": "New Zealand"
       },
@@ -3430,6 +3348,88 @@
       "minimumOrderAmountInCents": 100
     },
     {
+      "id": "d8032da3-c1b9-456e-b626-41ce21f8c67b",
+      "name": "PAK'nSAVE Invercargill",
+      "banner": "PNS",
+      "address": "95 Tay Street, Invercargill, Invercargill, 9810",
+      "delivery": false,
+      "clickAndCollect": true,
+      "latitude": -46.4143,
+      "longitude": 168.353,
+      "openingHours": [
+        {
+          "day": "MONDAY",
+          "dayShort": "Mon",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "TUESDAY",
+          "dayShort": "Tue",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "WEDNESDAY",
+          "dayShort": "Wed",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "THURSDAY",
+          "dayShort": "Thu",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "FRIDAY",
+          "dayShort": "Fri",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "SATURDAY",
+          "dayShort": "Sat",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        },
+        {
+          "day": "SUNDAY",
+          "dayShort": "Sun",
+          "open": "8:00 AM",
+          "close": "9:00 PM"
+        }
+      ],
+      "phone": "0800 PAKNSAVE",
+      "localPhone": "032144864",
+      "linkDetails": {
+        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000000/9018/liquor-license.pdf"
+      },
+      "physicalStoreCode": "0000009018",
+      "region": "SI",
+      "salesOrgId": "12",
+      "onboardingMode": false,
+      "defaultCollectType": "CONCIERGE",
+      "expressTimeslots": false,
+      "onlineActive": true,
+      "physicalActive": true,
+      "servicesAndFacilities": [],
+      "physicalAddress": {
+        "houseID": "95",
+        "streetName": "Tay Street",
+        "cityName": "Invercargill",
+        "regionName": "Southland",
+        "districtName": "Invercargill",
+        "postalCode": "9810",
+        "countryCode": "NZ",
+        "countryName": "New Zealand"
+      },
+      "deliverySubscriptionProperties": {
+        "available": false
+      },
+      "minimumOrderAmountInCents": 100
+    },
+    {
       "id": "90082979-fb9f-4305-9c72-83274fc438cc",
       "name": "PAK'nSAVE Dunedin",
       "banner": "PNS",
@@ -3831,6 +3831,88 @@
         "regionName": "Canterbury",
         "districtName": "Redwood",
         "postalCode": "8051",
+        "countryCode": "NZ",
+        "countryName": "New Zealand"
+      },
+      "deliverySubscriptionProperties": {
+        "available": false
+      },
+      "minimumOrderAmountInCents": 100
+    },
+    {
+      "id": "4a279605-eaa8-470d-bcd4-0a9e3c9ab43b",
+      "name": "PAK'nSAVE Riccarton",
+      "banner": "PNS",
+      "address": "129 Riccarton Road, Riccarton, Christchurch, 8041",
+      "delivery": false,
+      "clickAndCollect": true,
+      "latitude": -43.5312,
+      "longitude": 172.5963,
+      "openingHours": [
+        {
+          "day": "MONDAY",
+          "dayShort": "Mon",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "TUESDAY",
+          "dayShort": "Tue",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "WEDNESDAY",
+          "dayShort": "Wed",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "THURSDAY",
+          "dayShort": "Thu",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "FRIDAY",
+          "dayShort": "Fri",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "SATURDAY",
+          "dayShort": "Sat",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        },
+        {
+          "day": "SUNDAY",
+          "dayShort": "Sun",
+          "open": "7:00 AM",
+          "close": "10:00 PM"
+        }
+      ],
+      "phone": "0800 PAKNSAVE",
+      "localPhone": "033489727",
+      "linkDetails": {
+        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000000/9031/liquor-license.pdf"
+      },
+      "physicalStoreCode": "0000009031",
+      "region": "SI",
+      "salesOrgId": "12",
+      "onboardingMode": false,
+      "defaultCollectType": "CONCIERGE",
+      "expressTimeslots": false,
+      "onlineActive": true,
+      "physicalActive": true,
+      "servicesAndFacilities": [],
+      "physicalAddress": {
+        "houseID": "129",
+        "streetName": "Riccarton Road",
+        "cityName": "Christchurch",
+        "regionName": "Canterbury",
+        "districtName": "Riccarton",
+        "postalCode": "8041",
         "countryCode": "NZ",
         "countryName": "New Zealand"
       },
@@ -4323,88 +4405,6 @@
         "regionName": "Canterbury",
         "districtName": "Hornby",
         "postalCode": "8042",
-        "countryCode": "NZ",
-        "countryName": "New Zealand"
-      },
-      "deliverySubscriptionProperties": {
-        "available": false
-      },
-      "minimumOrderAmountInCents": 100
-    },
-    {
-      "id": "4a279605-eaa8-470d-bcd4-0a9e3c9ab43b",
-      "name": "PAK'nSAVE Riccarton",
-      "banner": "PNS",
-      "address": "129 Riccarton Road, Riccarton, Christchurch, 8041",
-      "delivery": false,
-      "clickAndCollect": true,
-      "latitude": -43.5312,
-      "longitude": 172.5963,
-      "openingHours": [
-        {
-          "day": "MONDAY",
-          "dayShort": "Mon",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "TUESDAY",
-          "dayShort": "Tue",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "WEDNESDAY",
-          "dayShort": "Wed",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "THURSDAY",
-          "dayShort": "Thu",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "FRIDAY",
-          "dayShort": "Fri",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "SATURDAY",
-          "dayShort": "Sat",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        },
-        {
-          "day": "SUNDAY",
-          "dayShort": "Sun",
-          "open": "7:00 AM",
-          "close": "10:00 PM"
-        }
-      ],
-      "phone": "0800 PAKNSAVE",
-      "localPhone": "033489727",
-      "linkDetails": {
-        "liquorLicenseUrl": "https://s3-ap-southeast-2.amazonaws.com/prod-prod-grability-bucket/documents/000000/9031/liquor-license.pdf"
-      },
-      "physicalStoreCode": "0000009031",
-      "region": "SI",
-      "salesOrgId": "12",
-      "onboardingMode": false,
-      "defaultCollectType": "CONCIERGE",
-      "expressTimeslots": false,
-      "onlineActive": true,
-      "physicalActive": true,
-      "servicesAndFacilities": [],
-      "physicalAddress": {
-        "houseID": "129",
-        "streetName": "Riccarton Road",
-        "cityName": "Christchurch",
-        "regionName": "Canterbury",
-        "districtName": "Riccarton",
-        "postalCode": "8041",
         "countryCode": "NZ",
         "countryName": "New Zealand"
       },

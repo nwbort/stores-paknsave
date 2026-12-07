@@ -60,7 +60,7 @@
   "region": "NI",
   "salesOrgId": "5000",
   "onboardingMode": false,
-  "defaultCollectType": "LOCKER",
+  "defaultCollectType": "CONCIERGE",
   "expressTimeslots": true,
   "expressProductLimit": 0,
   "onlineActive": true,
